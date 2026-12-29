@@ -1,0 +1,305 @@
+{
+  "id": "raftul",
+  "name": "RAFTUL",
+  "tagline": "biblioteci și cutii de cărți",
+  "singular": "Raft de cărți",
+  "icon": "📚",
+  "color": "#1e2a5a",
+  "data": "https://chiuta.ro/vatra-date/raftul/",
+  "tag": "vatra-raftul",
+  "version": "0.6.0",
+  "fields": {
+    "amenity": "Tip",
+    "opening_hours": "Program",
+    "operator": "Administrator",
+    "wheelchair": "Acces cu scaun rulant",
+    "phone": "Telefon",
+    "website": "Site"
+  },
+  "values": {
+    "library": "bibliotecă",
+    "public_bookcase": "cutie de cărți",
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial"
+  },
+  "reports": {
+    "ok": "✅ Deschis / are cărți",
+    "empty": "📭 Gol sau închis",
+    "missing": "❓ Nu mai există"
+  },
+  "bad": [
+    "empty",
+    "missing"
+  ],
+  "filters": [
+    {
+      "id": "lib",
+      "tag": "amenity",
+      "value": "library",
+      "label": "🏛️ Biblioteci"
+    },
+    {
+      "id": "box",
+      "tag": "amenity",
+      "value": "public_bookcase",
+      "label": "📦 Cutii de cărți"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "libraries and public bookcases",
+      "singular": "Bookshelf",
+      "fields": {
+        "amenity": "Type",
+        "opening_hours": "Hours",
+        "operator": "Operator",
+        "wheelchair": "Wheelchair access",
+        "phone": "Phone",
+        "website": "Website"
+      },
+      "values": {
+        "library": "library",
+        "public_bookcase": "public bookcase",
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited"
+      },
+      "reports": {
+        "ok": "✅ Open / has books",
+        "empty": "📭 Empty or closed",
+        "missing": "❓ No longer there"
+      },
+      "filters": {
+        "lib": "🏛️ Libraries",
+        "box": "📦 Bookcases",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "könyvtárak és könyvszekrények",
+      "singular": "Könyvespolc",
+      "fields": {
+        "amenity": "Típus",
+        "opening_hours": "Nyitvatartás",
+        "operator": "Üzemeltető",
+        "wheelchair": "Kerekesszékkel",
+        "phone": "Telefon",
+        "website": "Weboldal"
+      },
+      "values": {
+        "library": "könyvtár",
+        "public_bookcase": "könyvszekrény",
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben"
+      },
+      "reports": {
+        "ok": "✅ Nyitva / van könyv",
+        "empty": "📭 Üres vagy zárva",
+        "missing": "❓ Már nincs meg"
+      },
+      "filters": {
+        "lib": "🏛️ Könyvtárak",
+        "box": "📦 Könyvszekrények",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Bibliotheken und Bücherschränke",
+      "singular": "Bücherregal",
+      "fields": {
+        "amenity": "Typ",
+        "opening_hours": "Öffnungszeiten",
+        "operator": "Betreiber",
+        "wheelchair": "Rollstuhlzugang",
+        "phone": "Telefon",
+        "website": "Website"
+      },
+      "values": {
+        "library": "Bibliothek",
+        "public_bookcase": "Bücherschrank",
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt"
+      },
+      "reports": {
+        "ok": "✅ Offen / hat Bücher",
+        "empty": "📭 Leer oder zu",
+        "missing": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "lib": "🏛️ Bibliotheken",
+        "box": "📦 Bücherschränke",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "bibliothèques et boîtes à livres",
+      "singular": "Étagère",
+      "fields": {
+        "amenity": "Type",
+        "opening_hours": "Horaires",
+        "operator": "Exploitant",
+        "wheelchair": "Accès fauteuil",
+        "phone": "Téléphone",
+        "website": "Site web"
+      },
+      "values": {
+        "library": "bibliothèque",
+        "public_bookcase": "boîte à livres",
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel"
+      },
+      "reports": {
+        "ok": "✅ Ouvert / garni",
+        "empty": "📭 Vide ou fermé",
+        "missing": "❓ N’existe plus"
+      },
+      "filters": {
+        "lib": "🏛️ Bibliothèques",
+        "box": "📦 Boîtes à livres",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde găsesc o carte?",
+      "lead": "Biblioteci și cutii de cărți din România, așa cum apar în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "📦",
+          "Ia una, lasă una",
+          "Găsești cutiile de schimb de cărți marcate pe hartă."
+        ],
+        [
+          "📭",
+          "E goală?",
+          "Spune-le celorlalți dacă raftul e gol sau locul închis."
+        ]
+      ],
+      "faq": [
+        [
+          "Programul e corect?",
+          "Poate fi vechi. Verifică la bibliotecă înainte de drum."
+        ],
+        [
+          "Pot adăuga o cutie de cărți?",
+          "Da, din aplicație. Apare pentru toți după confirmări."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I find a book?",
+      "lead": "Libraries and public bookcases in Romania as mapped in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "📦",
+          "Take one, leave one",
+          "Find the book exchange boxes on the map."
+        ],
+        [
+          "📭",
+          "Empty?",
+          "Tell others if the shelf is empty or the place closed."
+        ]
+      ],
+      "faq": [
+        [
+          "Are the hours right?",
+          "They may be outdated. Check with the library before going."
+        ],
+        [
+          "Can I add a bookcase?",
+          "Yes, in the app. It shows for everyone after confirmations."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol találok könyvet?",
+      "lead": "Romániai könyvtárak és könyvszekrények az OpenStreetMap alapján, jelentésekkel.",
+      "cards": [
+        [
+          "📦",
+          "Vigyél egyet, hozz egyet",
+          "Megtalálod a térképre felvett könyvcserélőket."
+        ],
+        [
+          "📭",
+          "Üres?",
+          "Szólj, ha üres a polc vagy zárva a hely."
+        ]
+      ],
+      "faq": [
+        [
+          "Pontos a nyitvatartás?",
+          "Lehet, hogy elavult. Indulás előtt ellenőrizd a könyvtárnál."
+        ],
+        [
+          "Felvehetek egy könyvszekrényt?",
+          "Igen, az alkalmazásban. Megerősítések után mindenki látja."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo finde ich ein Buch?",
+      "lead": "Bibliotheken und Bücherschränke in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "📦",
+          "Nimm eins, bring eins",
+          "Finde die erfassten Tauschschränke."
+        ],
+        [
+          "📭",
+          "Leer?",
+          "Sag Bescheid, wenn leer oder geschlossen."
+        ]
+      ],
+      "faq": [
+        [
+          "Stimmen die Öffnungszeiten?",
+          "Sie können veraltet sein. Vorher bei der Bibliothek prüfen."
+        ],
+        [
+          "Kann ich einen Schrank hinzufügen?",
+          "Ja, in der App. Nach Bestätigungen sehen es alle."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où trouver un livre ?",
+      "lead": "Bibliothèques et boîtes à livres en Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "📦",
+          "Prenez, déposez",
+          "Trouvez les boîtes d’échange cartographiées."
+        ],
+        [
+          "📭",
+          "Vide ?",
+          "Prévenez si c’est vide ou fermé."
+        ]
+      ],
+      "faq": [
+        [
+          "Les horaires sont-ils justes ?",
+          "Ils peuvent être dépassés. Vérifiez auprès de la bibliothèque."
+        ],
+        [
+          "Puis-je ajouter une boîte ?",
+          "Oui, dans l’application. Visible par tous après confirmations."
+        ]
+      ]
+    }
+  }
+}
