@@ -1,0 +1,55 @@
+{
+ "tagline": "kitaphaneler ve umumiy kitap dolapları",
+ "singular": "Kitap rafı",
+ "fields": {
+  "amenity": "Çeşit",
+  "opening_hours": "İş saatları",
+  "operator": "İşletici",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "phone": "Telefon",
+  "website": "Sayt"
+ },
+ "reports": {
+  "ok": "✅ Açıq / kitap bar",
+  "empty": "📭 Boş yaki qapalı",
+  "missing": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Kitapnı qaydan tapayım?",
+  "lead": "Romaniyada kitaphaneler ve umumiy kitap dolapları, OpenStreetMap'te olğanı kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "📦",
+    "Birini al, birini qaldır",
+    "Haritada kitap deñiştirüv qutularını tap."
+   ],
+   [
+    "📭",
+    "Boşmı?",
+    "Raf boş yaki yer qapalı olsa, başqalarğa ayt."
+   ]
+  ],
+  "faq": [
+   [
+    "Saatlar doğrumı?",
+    "Eskirgen olmaq mümkün. Barmazdan evel kitaphaneden teşker."
+   ],
+   [
+    "Kitap dolabı qoşıp olamı?",
+    "Ebet, programmada. Tasdıqlardan soñ er keske körüne."
+   ]
+  ]
+ },
+ "values": {
+  "library": "kitaphane",
+  "public_bookcase": "umumiy kitap dolabı",
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen"
+ },
+ "filters": {
+  "lib": "🏛️ Kitaphaneler",
+  "box": "📦 Kitap dolapları",
+  "wc": "♿ İrişimli"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteche e punti scambio libri",
+ "singular": "Scaffale di libri",
+ "fields": {
+  "amenity": "Tipo",
+  "opening_hours": "Orari",
+  "operator": "Gestore",
+  "wheelchair": "Accesso in carrozzina",
+  "phone": "Telefono",
+  "website": "Sito web"
+ },
+ "reports": {
+  "ok": "✅ Aperto / ha libri",
+  "empty": "📭 Vuoto o chiuso",
+  "missing": "❓ Non c’è più"
+ },
+ "landing": {
+  "headline": "Dove trovo un libro?",
+  "lead": "Biblioteche e punti scambio libri in Romania come mappati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "📦",
+    "Prendine uno, lasciane uno",
+    "Trova sulla mappa le casette per lo scambio di libri."
+   ],
+   [
+    "📭",
+    "Vuoto?",
+    "Fai sapere agli altri se lo scaffale è vuoto o il luogo chiuso."
+   ]
+  ],
+  "faq": [
+   [
+    "Gli orari sono giusti?",
+    "Possono essere superati. Verifica con la biblioteca prima di andare."
+   ],
+   [
+    "Posso aggiungere un punto scambio?",
+    "Sì, nell’app. Compare per tutti dopo le conferme."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteca",
+  "public_bookcase": "punto scambio libri",
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteche",
+  "box": "📦 Scambio libri",
+  "wc": "♿ Accessibile"
+ }
+}

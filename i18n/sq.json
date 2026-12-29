@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteka dhe rafte publike librash",
+ "singular": "Raft librash",
+ "fields": {
+  "amenity": "Lloji",
+  "opening_hours": "Orari",
+  "operator": "Operatori",
+  "wheelchair": "Qasje me karrocë",
+  "phone": "Telefoni",
+  "website": "Faqja web"
+ },
+ "reports": {
+  "ok": "✅ Hapur / ka libra",
+  "empty": "📭 Bosh ose mbyllur",
+  "missing": "❓ S'është më aty"
+ },
+ "landing": {
+  "headline": "Ku mund të gjej një libër?",
+  "lead": "Biblioteka dhe rafte publike librash në Rumani siç janë hartuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "📦",
+    "Merr një, lër një",
+    "Gjej në hartë kutitë e shkëmbimit të librave."
+   ],
+   [
+    "📭",
+    "Bosh?",
+    "Tregoju të tjerëve nëse rafti është bosh ose vendi i mbyllur."
+   ]
+  ],
+  "faq": [
+   [
+    "A është orari i saktë?",
+    "Mund të jetë i vjetruar. Pyet bibliotekën para se të shkosh."
+   ],
+   [
+    "A mund të shtoj një raft librash?",
+    "Po, në aplikacion. U shfaqet të gjithëve pas konfirmimeve."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotekë",
+  "public_bookcase": "raft publik librash",
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteka",
+  "box": "📦 Rafte librash",
+  "wc": "♿ Me qasje"
+ }
+}

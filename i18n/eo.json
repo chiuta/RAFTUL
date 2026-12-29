@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotekoj kaj publikaj librobretoj",
+ "singular": "Librobreto",
+ "fields": {
+  "amenity": "Speco",
+  "opening_hours": "Horaro",
+  "operator": "Funkciiganto",
+  "wheelchair": "Rulseĝa aliro",
+  "phone": "Telefono",
+  "website": "Retejo"
+ },
+ "reports": {
+  "ok": "✅ Malfermita / havas librojn",
+  "empty": "📭 Malplena aŭ fermita",
+  "missing": "❓ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kie mi povas trovi libron?",
+  "lead": "Bibliotekoj kaj publikaj librobretoj en Rumanio, kiel mapigite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "📦",
+    "Prenu unu, lasu unu",
+    "Trovu la kestojn por librointerŝanĝo sur la mapo."
+   ],
+   [
+    "📭",
+    "Malplena?",
+    "Diru al aliaj, se la breto estas malplena aŭ la loko fermita."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la horaroj estas ĝustaj?",
+    "Ili povas esti malaktualaj. Kontrolu ĉe la biblioteko antaŭ ol iri."
+   ],
+   [
+    "Ĉu mi povas aldoni librobreton?",
+    "Jes, en la aplikaĵo. Ĝi aperas por ĉiuj post konfirmoj."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteko",
+  "public_bookcase": "publika librobreto",
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotekoj",
+  "box": "📦 Librobretoj",
+  "wc": "♿ Alirebla"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliothecae et armaria librorum publica",
+ "singular": "Pluteus librorum",
+ "fields": {
+  "amenity": "Genus",
+  "opening_hours": "Horae",
+  "operator": "Curator",
+  "wheelchair": "Aditus sellae rotatili",
+  "phone": "Telephonum",
+  "website": "Situs interretialis"
+ },
+ "reports": {
+  "ok": "✅ Apertum / libros habet",
+  "empty": "📭 Vacuum aut clausum",
+  "missing": "❓ Non iam exstat"
+ },
+ "landing": {
+  "headline": "Ubi librum inveniam?",
+  "lead": "Bibliothecae et armaria librorum publica in Romania, ut in OpenStreetMap sunt, cum nuntiis hominum.",
+  "cards": [
+   [
+    "📦",
+    "Sume unum, relinque unum",
+    "Capsas librorum permutandorum in tabula inveni."
+   ],
+   [
+    "📭",
+    "Vacuum?",
+    "Aliis dic si pluteus vacuus aut locus clausus est."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne horae rectae?",
+    "Obsoletae esse possunt. Apud bibliothecam inspice antequam eas."
+   ],
+   [
+    "Possumne armarium librorum addere?",
+    "Potes, in applicatione. Omnibus apparet post confirmationes."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotheca",
+  "public_bookcase": "armarium librorum publicum",
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliothecae",
+  "box": "📦 Armaria",
+  "wc": "♿ Pervium"
+ }
+}

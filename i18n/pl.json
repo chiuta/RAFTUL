@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteki i regały z książkami",
+ "singular": "Półka z książkami",
+ "fields": {
+  "amenity": "Typ",
+  "opening_hours": "Godziny",
+  "operator": "Zarządca",
+  "wheelchair": "Dostęp dla wózków",
+  "phone": "Telefon",
+  "website": "Strona WWW"
+ },
+ "reports": {
+  "ok": "✅ Otwarte / są książki",
+  "empty": "📭 Puste lub zamknięte",
+  "missing": "❓ Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Gdzie znaleźć książkę?",
+  "lead": "Biblioteki i publiczne regały z książkami w Rumunii naniesione w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "📦",
+    "Weź jedną, zostaw jedną",
+    "Znajdź na mapie punkty wymiany książek."
+   ],
+   [
+    "📭",
+    "Pusto?",
+    "Daj innym znać, że półka jest pusta lub miejsce zamknięte."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy godziny są poprawne?",
+    "Mogą być nieaktualne. Przed wyjściem sprawdź w bibliotece."
+   ],
+   [
+    "Czy można dodać regał z książkami?",
+    "Tak, w aplikacji. Po potwierdzeniach zobaczą go wszyscy."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteka",
+  "public_bookcase": "regał z książkami",
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteki",
+  "box": "📦 Regały",
+  "wc": "♿ Dostępne"
+ }
+}

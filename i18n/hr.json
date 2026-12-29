@@ -1,0 +1,55 @@
+{
+ "tagline": "knjižnice i javne police s knjigama",
+ "singular": "Polica s knjigama",
+ "fields": {
+  "amenity": "Vrsta",
+  "opening_hours": "Radno vrijeme",
+  "operator": "Upravitelj",
+  "wheelchair": "Pristup kolicima",
+  "phone": "Telefon",
+  "website": "Web-stranica"
+ },
+ "reports": {
+  "ok": "✅ Otvoreno / ima knjiga",
+  "empty": "📭 Prazno ili zatvoreno",
+  "missing": "❓ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje mogu naći knjigu?",
+  "lead": "Knjižnice i javne police s knjigama u Rumunjskoj, kako su ucrtane u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "📦",
+    "Uzmi jednu, ostavi jednu",
+    "Pronađi kućice za razmjenu knjiga na karti."
+   ],
+   [
+    "📭",
+    "Prazno?",
+    "Javi drugima ako je polica prazna ili je mjesto zatvoreno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li radno vrijeme točno?",
+    "Može biti zastarjelo. Provjeri u knjižnici prije dolaska."
+   ],
+   [
+    "Mogu li dodati policu s knjigama?",
+    "Da, u aplikaciji. Svima se prikazuje nakon potvrda."
+   ]
+  ]
+ },
+ "values": {
+  "library": "knjižnica",
+  "public_bookcase": "javna polica s knjigama",
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično"
+ },
+ "filters": {
+  "lib": "🏛️ Knjižnice",
+  "box": "📦 Police s knjigama",
+  "wc": "♿ Pristupačno"
+ }
+}

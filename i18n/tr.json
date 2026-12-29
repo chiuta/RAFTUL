@@ -1,0 +1,55 @@
+{
+ "tagline": "kütüphaneler ve sokak kitaplıkları",
+ "singular": "Kitaplık",
+ "fields": {
+  "amenity": "Tür",
+  "opening_hours": "Saatler",
+  "operator": "İşletmeci",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "phone": "Telefon",
+  "website": "Web sitesi"
+ },
+ "reports": {
+  "ok": "✅ Açık / kitap var",
+  "empty": "📭 Boş ya da kapalı",
+  "missing": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Nereden kitap bulurum?",
+  "lead": "Romanya'daki kütüphaneler ve sokak kitaplıkları; OpenStreetMap'te işlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "📦",
+    "Birini al, birini bırak",
+    "Haritada kitap takas kutularını bul."
+   ],
+   [
+    "📭",
+    "Boş mu?",
+    "Raf boşsa ya da yer kapalıysa başkalarına haber ver."
+   ]
+  ],
+  "faq": [
+   [
+    "Saatler doğru mu?",
+    "Eski olabilir. Gitmeden önce kütüphaneden teyit et."
+   ],
+   [
+    "Kitaplık ekleyebilir miyim?",
+    "Evet, uygulamadan. Onaylardan sonra herkese görünür."
+   ]
+  ]
+ },
+ "values": {
+  "library": "kütüphane",
+  "public_bookcase": "sokak kitaplığı",
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı"
+ },
+ "filters": {
+  "lib": "🏛️ Kütüphaneler",
+  "box": "📦 Kitaplıklar",
+  "wc": "♿ Erişilebilir"
+ }
+}

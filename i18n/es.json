@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotecas y puntos de intercambio de libros",
+ "singular": "Estantería",
+ "fields": {
+  "amenity": "Tipo",
+  "opening_hours": "Horario",
+  "operator": "Gestor",
+  "wheelchair": "Acceso en silla de ruedas",
+  "phone": "Teléfono",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ Abierta / con libros",
+  "empty": "📭 Vacía o cerrada",
+  "missing": "❓ Ya no existe"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo encontrar un libro?",
+  "lead": "Bibliotecas y estanterías públicas de Rumanía cartografiadas en OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "📦",
+    "Coge uno, deja otro",
+    "Encuentra en el mapa las casetas de intercambio de libros."
+   ],
+   [
+    "📭",
+    "¿Vacía?",
+    "Avisa a otros si la estantería está vacía o el sitio cerrado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Son correctos los horarios?",
+    "Pueden estar desfasados. Consulta a la biblioteca antes de ir."
+   ],
+   [
+    "¿Puedo añadir una estantería?",
+    "Sí, en la app. Todos la verán tras las confirmaciones."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteca",
+  "public_bookcase": "estantería pública",
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotecas",
+  "box": "📦 Estanterías",
+  "wc": "♿ Accesible"
+ }
+}

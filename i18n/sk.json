@@ -1,0 +1,55 @@
+{
+ "tagline": "knižnice a verejné knižné búdky",
+ "singular": "Polica s knihami",
+ "fields": {
+  "amenity": "Typ",
+  "opening_hours": "Otváracie hodiny",
+  "operator": "Správca",
+  "wheelchair": "Prístup na vozíku",
+  "phone": "Telefón",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ Otvorené / má knihy",
+  "empty": "📭 Prázdne alebo zatvorené",
+  "missing": "❓ Už tam nie je"
+ },
+ "landing": {
+  "headline": "Kde nájdem knihu?",
+  "lead": "Knižnice a verejné knižné búdky v Rumunsku tak, ako sú zmapované v OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "📦",
+    "Jednu vezmi, jednu nechaj",
+    "Nájdi na mape búdky na výmenu kníh."
+   ],
+   [
+    "📭",
+    "Prázdne?",
+    "Daj vedieť ostatným, že polica je prázdna alebo miesto zatvorené."
+   ]
+  ],
+  "faq": [
+   [
+    "Sú otváracie hodiny správne?",
+    "Môžu byť zastarané. Pred cestou si ich over v knižnici."
+   ],
+   [
+    "Môžem pridať knižnú búdku?",
+    "Áno, v aplikácii. Po potvrdeniach sa zobrazí všetkým."
+   ]
+  ]
+ },
+ "values": {
+  "library": "knižnica",
+  "public_bookcase": "knižná búdka",
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene"
+ },
+ "filters": {
+  "lib": "🏛️ Knižnice",
+  "box": "📦 Búdky",
+  "wc": "♿ Bezbariérové"
+ }
+}

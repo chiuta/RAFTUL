@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotèke thaj publikane lilenqe dulapur",
+ "singular": "Lilenqo than",
+ "fields": {
+  "amenity": "Tipo",
+  "opening_hours": "Programo",
+  "operator": "Operatori",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "phone": "Telefono",
+  "website": "Web-rig"
+ },
+ "reports": {
+  "ok": "✅ Phuterdo / si lila",
+  "empty": "📭 Ćućo vaj phandlo",
+  "missing": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj śaj arakhav jekh lil?",
+  "lead": "Bibliotèke thaj publikane lilenqe dulapur ande Rumùnia sar si pe OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "📦",
+    "Le jekh, muk jekh",
+    "Arakh pe harta e kutǐe kaj parruven pes lila."
+   ],
+   [
+    "📭",
+    "Ćućo?",
+    "Phen e averenqe kana o dulapo si ćućo vaj o than phandlo."
+   ]
+  ],
+  "faq": [
+   [
+    "O programo si vorta?",
+    "Śaj te avel purano. Puć i bibliotèka anglal te ʒas."
+   ],
+   [
+    "Śaj thav jekh lilenqo dulapo?",
+    "Va, ande aplikàcia. Sarore dikhen les palal e konfirmàcie."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotèka",
+  "public_bookcase": "publikano lilenqo dulapo",
+  "yes": "va",
+  "no": "na",
+  "limited": "xari"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotèke",
+  "box": "📦 Dulapur",
+  "wc": "♿ Aresimasqe"
+ }
+}

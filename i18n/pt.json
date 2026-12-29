@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotecas e estantes públicas",
+ "singular": "Estante",
+ "fields": {
+  "amenity": "Tipo",
+  "opening_hours": "Horário",
+  "operator": "Operador",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "phone": "Telefone",
+  "website": "Site"
+ },
+ "reports": {
+  "ok": "✅ Aberto / tem livros",
+  "empty": "📭 Vazio ou fechado",
+  "missing": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde posso encontrar um livro?",
+  "lead": "Bibliotecas e estantes públicas na Roménia, tal como mapeadas no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "📦",
+    "Leva um, deixa um",
+    "Encontra no mapa as caixas de troca de livros."
+   ],
+   [
+    "📭",
+    "Vazia?",
+    "Avisa os outros se a estante está vazia ou o local fechado."
+   ]
+  ],
+  "faq": [
+   [
+    "Os horários estão certos?",
+    "Podem estar desatualizados. Confirma com a biblioteca antes de ires."
+   ],
+   [
+    "Posso adicionar uma estante?",
+    "Sim, na aplicação. Aparece para todos após confirmações."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteca",
+  "public_bookcase": "estante pública",
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotecas",
+  "box": "📦 Estantes",
+  "wc": "♿ Acessível"
+ }
+}
