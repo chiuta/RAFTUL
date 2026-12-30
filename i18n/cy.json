@@ -1,0 +1,55 @@
+{
+ "tagline": "llyfrgelloedd a chypyrddau llyfrau cyhoeddus",
+ "singular": "Silff lyfrau",
+ "fields": {
+  "amenity": "Math",
+  "opening_hours": "Oriau",
+  "operator": "Gweithredwr",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "phone": "Ffôn",
+  "website": "Gwefan"
+ },
+ "reports": {
+  "ok": "✅ Ar agor / llyfrau yno",
+  "empty": "📭 Gwag neu ar gau",
+  "missing": "❓ Ddim yno bellach"
+ },
+ "landing": {
+  "headline": "Ble alla i ddod o hyd i lyfr?",
+  "lead": "Llyfrgelloedd a chypyrddau llyfrau cyhoeddus yn Rwmania fel y'u mapiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "📦",
+    "Cymerwch un, gadewch un",
+    "Dewch o hyd i'r blychau cyfnewid llyfrau ar y map."
+   ],
+   [
+    "📭",
+    "Gwag?",
+    "Rhowch wybod i eraill os yw'r silff yn wag neu'r lle ar gau."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r oriau'n gywir?",
+    "Efallai eu bod wedi dyddio. Holwch y llyfrgell cyn mynd."
+   ],
+   [
+    "Alla i ychwanegu cwpwrdd llyfrau?",
+    "Gallwch, yn yr ap. Mae'n ymddangos i bawb ar ôl cadarnhadau."
+   ]
+  ]
+ },
+ "values": {
+  "library": "llyfrgell",
+  "public_bookcase": "cwpwrdd llyfrau cyhoeddus",
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig"
+ },
+ "filters": {
+  "lib": "🏛️ Llyfrgelloedd",
+  "box": "📦 Cypyrddau llyfrau",
+  "wc": "♿ Hygyrch"
+ }
+}

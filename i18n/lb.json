@@ -1,0 +1,55 @@
+{
+ "tagline": "Bibliothéiken an ëffentlech Bicherschief",
+ "singular": "Bicherregal",
+ "fields": {
+  "amenity": "Typ",
+  "opening_hours": "Ëffnungszäiten",
+  "operator": "Bedreiwer",
+  "wheelchair": "Zougang mam Rollstull",
+  "phone": "Telefon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Op / huet Bicher",
+  "empty": "📭 Eidel oder zou",
+  "missing": "❓ Net méi do"
+ },
+ "landing": {
+  "headline": "Wou fannen ech e Buch?",
+  "lead": "Bibliothéiken an ëffentlech Bicherschief a Rumänien, wéi an OpenStreetMap kartéiert, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "📦",
+    "Huelt een, loosst een do",
+    "Fannt d'Bichertauschboxen op der Kaart."
+   ],
+   [
+    "📭",
+    "Eidel?",
+    "Sot deenen anere Bescheed, wann de Regal eidel oder d'Plaz zou ass."
+   ]
+  ],
+  "faq": [
+   [
+    "Stëmmen d'Ëffnungszäiten?",
+    "Si kënnen iwwerholl sinn. Frot bei der Bibliothéik no, ier Dir dohi gitt."
+   ],
+   [
+    "Kann ech e Bicherschaf derbäisetzen?",
+    "Jo, an der App. No Bestätegunge gesäit jiddereen en."
+   ]
+  ]
+ },
+ "values": {
+  "library": "Bibliothéik",
+  "public_bookcase": "ëffentleche Bicherschaf",
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliothéiken",
+  "box": "📦 Bicherschief",
+  "wc": "♿ Zougänglech"
+ }
+}

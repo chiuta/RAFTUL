@@ -1,0 +1,55 @@
+{
+ "tagline": "kitabxanalar və ictimai kitab rəfləri",
+ "singular": "Kitab rəfi",
+ "fields": {
+  "amenity": "Növ",
+  "opening_hours": "İş saatları",
+  "operator": "Operator",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Açıqdır / kitab var",
+  "empty": "📭 Boşdur və ya bağlıdır",
+  "missing": "❓ Artıq orada deyil"
+ },
+ "landing": {
+  "headline": "Kitabı harada tapa bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də xəritəyə salınmış kitabxanalar və ictimai kitab rəfləri, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "📦",
+    "Birini götür, birini qoy",
+    "Xəritədə kitab mübadiləsi qutularını tapın."
+   ],
+   [
+    "📭",
+    "Boşdur?",
+    "Rəf boşdursa və ya yer bağlıdırsa, başqalarına bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "İş saatları düzgündürmü?",
+    "Onlar köhnəlmiş ola bilər. Getməzdən əvvəl kitabxanadan yoxlayın."
+   ],
+   [
+    "Kitab rəfi əlavə edə bilərəmmi?",
+    "Bəli, tətbiqdə. Təsdiqlərdən sonra hamıya görünür."
+   ]
+  ]
+ },
+ "values": {
+  "library": "kitabxana",
+  "public_bookcase": "ictimai kitab rəfi",
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud"
+ },
+ "filters": {
+  "lib": "🏛️ Kitabxanalar",
+  "box": "📦 Kitab rəfləri",
+  "wc": "♿ Əlçatan"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "imitapo yolwazi namashalofu ezincwadi omphakathi",
+ "singular": "Ishalofu lezincwadi",
+ "fields": {
+  "amenity": "Uhlobo",
+  "opening_hours": "Amahora",
+  "operator": "Umsebenzisi ophethe",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi"
+ },
+ "reports": {
+  "ok": "✅ Kuvuliwe / kunezincwadi",
+  "empty": "📭 Alinalutho noma livaliwe",
+  "missing": "❓ Alisekho lapho"
+ },
+ "landing": {
+  "headline": "Ngingayitholaphi incwadi?",
+  "lead": "Imitapo yolwazi namashalofu ezincwadi omphakathi eRomania njengoba efakwe emephini ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "📦",
+    "Thatha eyodwa, shiya eyodwa",
+    "Thola amabhokisi okushintshisana ngezincwadi emephini."
+   ],
+   [
+    "📭",
+    "Alinalutho?",
+    "Tshela abanye uma ishalofu lingenalutho noma indawo ivaliwe."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe amahora alungile?",
+    "Kungenzeka aphelelwe yisikhathi. Buza emtapweni wolwazi ngaphambi kokuya."
+   ],
+   [
+    "Ingabe ngingangeza ishalofu lezincwadi?",
+    "Yebo, ku-app. Liboniswa wonke umuntu ngemuva kokuqinisekiswa."
+   ]
+  ]
+ },
+ "values": {
+  "library": "umtapo wolwazi",
+  "public_bookcase": "ishalofu lezincwadi lomphakathi",
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe"
+ },
+ "filters": {
+  "lib": "🏛️ Imitapo yolwazi",
+  "box": "📦 Amashalofu ezincwadi",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

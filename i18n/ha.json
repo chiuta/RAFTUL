@@ -1,0 +1,55 @@
+{
+ "tagline": "ɗakunan karatu da akwatunan littattafai na jama'a",
+ "singular": "Kantar littattafai",
+ "fields": {
+  "amenity": "Iri",
+  "opening_hours": "Lokutan aiki",
+  "operator": "Mai gudanarwa",
+  "wheelchair": "Shigar keken guragu",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo"
+ },
+ "reports": {
+  "ok": "✅ A buɗe / akwai littattafai",
+  "empty": "📭 Fanko ko a rufe",
+  "missing": "❓ Ba ya nan kuma"
+ },
+ "landing": {
+  "headline": "A ina zan sami littafi?",
+  "lead": "Ɗakunan karatu da akwatunan littattafai na jama'a a Romania kamar yadda aka sa su a taswirar OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "📦",
+    "Ɗauki ɗaya, bar ɗaya",
+    "Nemo akwatunan musayar littattafai a taswira."
+   ],
+   [
+    "📭",
+    "Fanko ne?",
+    "Sanar da wasu idan kantar fanko ce ko wurin a rufe yake."
+   ]
+  ],
+  "faq": [
+   [
+    "Lokutan aikin daidai ne?",
+    "Suna iya zama tsofaffi. Tabbatar da ɗakin karatun kafin ka je."
+   ],
+   [
+    "Zan iya ƙara akwatin littattafai?",
+    "Eh, a manhajar. Yana bayyana wa kowa bayan tabbatarwa."
+   ]
+  ]
+ },
+ "values": {
+  "library": "ɗakin karatu",
+  "public_bookcase": "akwatin littattafai na jama'a",
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka"
+ },
+ "filters": {
+  "lib": "🏛️ Ɗakunan karatu",
+  "box": "📦 Akwatunan littattafai",
+  "wc": "♿ Ana iya shiga"
+ }
+}

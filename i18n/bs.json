@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteke i javne police za knjige",
+ "singular": "Polica za knjige",
+ "fields": {
+  "amenity": "Vrsta",
+  "opening_hours": "Radno vrijeme",
+  "operator": "Operator",
+  "wheelchair": "Pristup za invalidska kolica",
+  "phone": "Telefon",
+  "website": "Web stranica"
+ },
+ "reports": {
+  "ok": "✅ Otvoreno / ima knjiga",
+  "empty": "📭 Prazno ili zatvoreno",
+  "missing": "❓ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje mogu pronaći knjigu?",
+  "lead": "Biblioteke i javne police za knjige u Rumuniji, kako su ucrtane u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "📦",
+    "Uzmi jednu, ostavi jednu",
+    "Pronađite ormariće za razmjenu knjiga na karti."
+   ],
+   [
+    "📭",
+    "Prazno?",
+    "Javite drugima ako je polica prazna ili je mjesto zatvoreno."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je radno vrijeme tačno?",
+    "Može biti zastarjelo. Provjerite u biblioteci prije polaska."
+   ],
+   [
+    "Mogu li dodati policu za knjige?",
+    "Da, u aplikaciji. Nakon potvrda prikazuje se svima."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteka",
+  "public_bookcase": "javna polica za knjige",
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteke",
+  "box": "📦 Police za knjige",
+  "wc": "♿ Pristupačno"
+ }
+}

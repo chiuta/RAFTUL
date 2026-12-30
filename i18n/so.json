@@ -1,0 +1,55 @@
+{
+ "tagline": "maktabadaha iyo khaanadaha buugaagta dadweynaha",
+ "singular": "Khaanad buugaag",
+ "fields": {
+  "amenity": "Nooca",
+  "opening_hours": "Saacadaha",
+  "operator": "Hawlwadeenka",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "phone": "Telefoon",
+  "website": "Mareeg"
+ },
+ "reports": {
+  "ok": "✅ Wuu furan yahay / buugaag baa ku jira",
+  "empty": "📭 Madhan ama xiran",
+  "missing": "❓ Hadda halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Xaggee buug ka heli karaa?",
+  "lead": "Maktabadaha iyo khaanadaha buugaagta dadweynaha ee Romania sida ku jirta OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "📦",
+    "Mid qaado, mid dhig",
+    "Khariidadda ka hel sanduuqyada isweydaarsiga buugaagta."
+   ],
+   [
+    "📭",
+    "Ma madhan yahay?",
+    "Dadka kale u sheeg haddii khaanaddu madhan tahay ama goobtu xiran tahay."
+   ]
+  ],
+  "faq": [
+   [
+    "Saacaduhu ma sax baa?",
+    "Waxaa laga yaabaa inay duugoobeen. Maktabadda ka hubi intaadan tagin."
+   ],
+   [
+    "Khaanad buugaag ma ku dari karaa?",
+    "Haa, app-ka gudihiisa. Qof walba wuu u muuqdaa kadib xaqiijino."
+   ]
+  ]
+ },
+ "values": {
+  "library": "maktabad",
+  "public_bookcase": "khaanad buugaag dadweyne",
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan"
+ },
+ "filters": {
+  "lib": "🏛️ Maktabado",
+  "box": "📦 Khaanado buugaag",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

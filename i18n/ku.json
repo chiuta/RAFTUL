@@ -1,0 +1,55 @@
+{
+ "tagline": "pirtûkxane û refên pirtûkan ên giştî",
+ "singular": "Refa pirtûkan",
+ "fields": {
+  "amenity": "Cure",
+  "opening_hours": "Demjimêr",
+  "operator": "Operator",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "phone": "Telefon",
+  "website": "Malper"
+ },
+ "reports": {
+  "ok": "✅ Vekirî / pirtûk hene",
+  "empty": "📭 Vala an girtî",
+  "missing": "❓ Êdî li wir tune"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim pirtûkekê bibînim?",
+  "lead": "Pirtûkxane û refên pirtûkan ên giştî li Romanyayê, wek ku di OpenStreetMap de hatine nexşekirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "📦",
+    "Yekê bibe, yekê bihêle",
+    "Sindoqên guherandina pirtûkan li ser nexşeyê bibîne."
+   ],
+   [
+    "📭",
+    "Vala ye?",
+    "Ji yên din re bêje heke ref vala be an cih girtî be."
+   ]
+  ],
+  "faq": [
+   [
+    "Demjimêr rast in?",
+    "Dibe ku kevn bin. Berî ku tu herî, bi pirtûkxaneyê re kontrol bike."
+   ],
+   [
+    "Ez dikarim refeke pirtûkan zêde bikim?",
+    "Erê, di sepanê de. Piştî piştrastkirinan ji her kesî re xuya dibe."
+   ]
+  ]
+ },
+ "values": {
+  "library": "pirtûkxane",
+  "public_bookcase": "refa pirtûkan a giştî",
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar"
+ },
+ "filters": {
+  "lib": "🏛️ Pirtûkxane",
+  "box": "📦 Refên pirtûkan",
+  "wc": "♿ Gihîştbar"
+ }
+}

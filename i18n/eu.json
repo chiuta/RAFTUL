@@ -1,0 +1,55 @@
+{
+ "tagline": "liburutegiak eta liburu-truke publikoko apalak",
+ "singular": "Liburu-apala",
+ "fields": {
+  "amenity": "Mota",
+  "opening_hours": "Ordutegia",
+  "operator": "Operadorea",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "phone": "Telefonoa",
+  "website": "Webgunea"
+ },
+ "reports": {
+  "ok": "✅ Irekita / liburuak ditu",
+  "empty": "📭 Hutsik edo itxita",
+  "missing": "❓ Jada ez dago"
+ },
+ "landing": {
+  "headline": "Non aurki dezaket liburu bat?",
+  "lead": "Errumaniako liburutegiak eta liburu-apal publikoak, OpenStreetMap-en mapatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "📦",
+    "Hartu bat, utzi beste bat",
+    "Bilatu liburuak trukatzeko kutxak mapan."
+   ],
+   [
+    "📭",
+    "Hutsik?",
+    "Esan besteei apala hutsik edo lekua itxita dagoela."
+   ]
+  ],
+  "faq": [
+   [
+    "Zuzenak dira ordutegiak?",
+    "Baliteke zaharkituta egotea. Galdetu liburutegian joan aurretik."
+   ],
+   [
+    "Liburu-apal bat gehi dezaket?",
+    "Bai, aplikazioan. Berrespenen ondoren guztiei agertzen zaie."
+   ]
+  ]
+ },
+ "values": {
+  "library": "liburutegia",
+  "public_bookcase": "liburu-apal publikoa",
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua"
+ },
+ "filters": {
+  "lib": "🏛️ Liburutegiak",
+  "box": "📦 Liburu-apalak",
+  "wc": "♿ Irisgarria"
+ }
+}

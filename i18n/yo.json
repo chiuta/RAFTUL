@@ -1,0 +1,55 @@
+{
+ "tagline": "àwọn ilé ìkàwé àti àpótí ìwé gbangba",
+ "singular": "Selifu ìwé",
+ "fields": {
+  "amenity": "Irú",
+  "opening_hours": "Àwọn wákàtí",
+  "operator": "Olùṣàkóso",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù"
+ },
+ "reports": {
+  "ok": "✅ Ó ṣí / ó ní ìwé",
+  "empty": "📭 Ó ṣófo tàbí ó ti pa",
+  "missing": "❓ Kò sí níbẹ̀ mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè rí ìwé?",
+  "lead": "Àwọn ilé ìkàwé àti àpótí ìwé gbangba ní Romania gẹ́gẹ́ bí a ṣe fi wọ́n sórí máàpù nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "📦",
+    "Mú ọ̀kan, fi ọ̀kan sílẹ̀",
+    "Wá àwọn àpótí pàṣípààrọ̀ ìwé lórí máàpù."
+   ],
+   [
+    "📭",
+    "Ó ṣófo?",
+    "Sọ fún àwọn ẹlòmíràn bí selifu bá ṣófo tàbí ibẹ̀ bá ti pa."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àwọn wákàtí náà tọ́?",
+    "Wọ́n lè ti pẹ́. Ṣàyẹ̀wò lọ́dọ̀ ilé ìkàwé kí o tó lọ."
+   ],
+   [
+    "Ṣé mo lè fi àpótí ìwé kan kún un?",
+    "Bẹ́ẹ̀ni, nínú áàpù. Yóò hàn sí gbogbo ènìyàn lẹ́yìn àwọn ìmúdájú."
+   ]
+  ]
+ },
+ "values": {
+  "library": "ilé ìkàwé",
+  "public_bookcase": "àpótí ìwé gbangba",
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà"
+ },
+ "filters": {
+  "lib": "🏛️ Àwọn ilé ìkàwé",
+  "box": "📦 Àwọn àpótí ìwé",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

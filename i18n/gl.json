@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotecas e estantes públicos de libros",
+ "singular": "Estante",
+ "fields": {
+  "amenity": "Tipo",
+  "opening_hours": "Horario",
+  "operator": "Operador",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "phone": "Teléfono",
+  "website": "Sitio web"
+ },
+ "reports": {
+  "ok": "✅ Aberto / ten libros",
+  "empty": "📭 Baleiro ou pechado",
+  "missing": "❓ Xa non está"
+ },
+ "landing": {
+  "headline": "Onde podo atopar un libro?",
+  "lead": "Bibliotecas e estantes públicos de libros de Romanía, segundo están cartografados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "📦",
+    "Colle un, deixa outro",
+    "Atopa no mapa as caixas de intercambio de libros."
+   ],
+   [
+    "📭",
+    "Baleiro?",
+    "Avisa aos demais se o estante está baleiro ou o lugar pechado."
+   ]
+  ],
+  "faq": [
+   [
+    "Son correctos os horarios?",
+    "Poden estar desactualizados. Compróbao coa biblioteca antes de ir."
+   ],
+   [
+    "Podo engadir un estante de libros?",
+    "Si, na aplicación. Amósase a todo o mundo despois das confirmacións."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteca",
+  "public_bookcase": "estante público de libros",
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotecas",
+  "box": "📦 Estantes de libros",
+  "wc": "♿ Accesible"
+ }
+}

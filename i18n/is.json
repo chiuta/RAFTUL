@@ -1,0 +1,55 @@
+{
+ "tagline": "bókasöfn og bókaskiptiskápar",
+ "singular": "Bókahilla",
+ "fields": {
+  "amenity": "Tegund",
+  "opening_hours": "Opnunartími",
+  "operator": "Rekstraraðili",
+  "wheelchair": "Hjólastólaaðgengi",
+  "phone": "Sími",
+  "website": "Vefsíða"
+ },
+ "reports": {
+  "ok": "✅ Opið / bækur til",
+  "empty": "📭 Tómt eða lokað",
+  "missing": "❓ Ekki lengur þarna"
+ },
+ "landing": {
+  "headline": "Hvar finn ég bók?",
+  "lead": "Bókasöfn og bókaskiptiskápar í Rúmeníu eins og þau eru kortlögð í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "📦",
+    "Taktu eina, skildu eina eftir",
+    "Finndu bókaskiptikassana á kortinu."
+   ],
+   [
+    "📭",
+    "Tómt?",
+    "Láttu aðra vita ef hillan er tóm eða staðurinn lokaður."
+   ]
+  ],
+  "faq": [
+   [
+    "Er opnunartíminn réttur?",
+    "Hann gæti verið úreltur. Kannaðu málið hjá bókasafninu áður en þú ferð."
+   ],
+   [
+    "Get ég bætt við bókaskáp?",
+    "Já, í appinu. Hann birtist öllum eftir staðfestingar."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bókasafn",
+  "public_bookcase": "bókaskiptiskápur",
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað"
+ },
+ "filters": {
+  "lib": "🏛️ Bókasöfn",
+  "box": "📦 Bókaskápar",
+  "wc": "♿ Aðgengilegt"
+ }
+}

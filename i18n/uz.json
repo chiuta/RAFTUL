@@ -1,0 +1,55 @@
+{
+ "tagline": "kutubxonalar va ommaviy kitob javonlari",
+ "singular": "Kitob javoni",
+ "fields": {
+  "amenity": "Turi",
+  "opening_hours": "Ish vaqti",
+  "operator": "Operator",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Ochiq / kitoblar bor",
+  "empty": "📭 Boʻsh yoki yopiq",
+  "missing": "❓ Endi u yerda yoʻq"
+ },
+ "landing": {
+  "headline": "Kitobni qayerdan topsam boʻladi?",
+  "lead": "Ruminiyadagi kutubxonalar va ommaviy kitob javonlari, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlar xabarlari.",
+  "cards": [
+   [
+    "📦",
+    "Birini oling, birini qoldiring",
+    "Xaritadan kitob almashish qutilarini toping."
+   ],
+   [
+    "📭",
+    "Boʻshmi?",
+    "Javon boʻsh yoki joy yopiq boʻlsa, boshqalarga xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Ish vaqti toʻgʻrimi?",
+    "U eskirgan boʻlishi mumkin. Borishdan oldin kutubxonadan aniqlang."
+   ],
+   [
+    "Kitob javoni qoʻshsa boʻladimi?",
+    "Ha, ilovada. Tasdiqlardan keyin u hammaga koʻrinadi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "kutubxona",
+  "public_bookcase": "ommaviy kitob javoni",
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan"
+ },
+ "filters": {
+  "lib": "🏛️ Kutubxonalar",
+  "box": "📦 Kitob javonlari",
+  "wc": "♿ Qulay kirish"
+ }
+}
