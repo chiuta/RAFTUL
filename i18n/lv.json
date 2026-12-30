@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotēkas un publiski grāmatu skapīši",
+ "singular": "Grāmatplaukts",
+ "fields": {
+  "amenity": "Tips",
+  "opening_hours": "Darba laiks",
+  "operator": "Apsaimniekotājs",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne"
+ },
+ "reports": {
+  "ok": "✅ Atvērts / ir grāmatas",
+  "empty": "📭 Tukšs vai slēgts",
+  "missing": "❓ Vairs tur nav"
+ },
+ "landing": {
+  "headline": "Kur atrast grāmatu?",
+  "lead": "Bibliotēkas un publiskie grāmatu skapīši Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "📦",
+    "Paņem vienu, atstāj vienu",
+    "Atrodi kartē grāmatu apmaiņas skapīšus."
+   ],
+   [
+    "📭",
+    "Tukšs?",
+    "Pasaki citiem, ja plaukts tukšs vai vieta slēgta."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai laiki ir pareizi?",
+    "Tie var būt novecojuši. Pirms iešanas pārjautā bibliotēkā."
+   ],
+   [
+    "Vai varu pievienot skapīti?",
+    "Jā, lietotnē. Pēc apstiprinājumiem to redz visi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotēka",
+  "public_bookcase": "publisks grāmatu skapītis",
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotēkas",
+  "box": "📦 Grāmatu skapīši",
+  "wc": "♿ Pieejams"
+ }
+}

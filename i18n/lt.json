@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotekos ir viešos knygų spintelės",
+ "singular": "Knygų lentyna",
+ "fields": {
+  "amenity": "Tipas",
+  "opening_hours": "Darbo laikas",
+  "operator": "Operatorius",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "phone": "Telefonas",
+  "website": "Svetainė"
+ },
+ "reports": {
+  "ok": "✅ Atidaryta / yra knygų",
+  "empty": "📭 Tuščia ar uždaryta",
+  "missing": "❓ Nebėra"
+ },
+ "landing": {
+  "headline": "Kur rasti knygą?",
+  "lead": "Bibliotekos ir viešos knygų spintelės Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "📦",
+    "Pasiimk vieną, palik vieną",
+    "Raskite knygų mainų spinteles žemėlapyje."
+   ],
+   [
+    "📭",
+    "Tuščia?",
+    "Praneškite kitiems, jei lentyna tuščia ar vieta uždaryta."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar laikas teisingas?",
+    "Jis gali būti pasenęs. Prieš eidami pasitikslinkite bibliotekoje."
+   ],
+   [
+    "Ar galiu pridėti spintelę?",
+    "Taip, programėlėje. Po patvirtinimų ją mato visi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteka",
+  "public_bookcase": "vieša knygų spintelė",
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotekos",
+  "box": "📦 Knygų spintelės",
+  "wc": "♿ Pritaikyta"
+ }
+}

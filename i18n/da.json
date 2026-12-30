@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteker og offentlige bogskabe",
+ "singular": "Bogreol",
+ "fields": {
+  "amenity": "Type",
+  "opening_hours": "Åbningstider",
+  "operator": "Operatør",
+  "wheelchair": "Kørestolsadgang",
+  "phone": "Telefon",
+  "website": "Hjemmeside"
+ },
+ "reports": {
+  "ok": "✅ Åbent / har bøger",
+  "empty": "📭 Tomt eller lukket",
+  "missing": "❓ Ikke længere dér"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg finde en bog?",
+  "lead": "Biblioteker og offentlige bogskabe i Rumænien fra OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "📦",
+    "Tag en, læg en",
+    "Find bogbytteskabene på kortet."
+   ],
+   [
+    "📭",
+    "Tomt?",
+    "Fortæl andre, hvis hylden er tom eller stedet lukket."
+   ]
+  ],
+  "faq": [
+   [
+    "Passer åbningstiderne?",
+    "De kan være forældede. Tjek med biblioteket, før du går."
+   ],
+   [
+    "Kan jeg tilføje et bogskab?",
+    "Ja, i appen. Det vises for alle efter bekræftelser."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotek",
+  "public_bookcase": "offentligt bogskab",
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteker",
+  "box": "📦 Bogskabe",
+  "wc": "♿ Tilgængelig"
+ }
+}

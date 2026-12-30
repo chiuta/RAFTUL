@@ -1,0 +1,55 @@
+{
+ "tagline": "kirjastot ja julkiset kirjakaapit",
+ "singular": "Kirjahylly",
+ "fields": {
+  "amenity": "Tyyppi",
+  "opening_hours": "Aukioloajat",
+  "operator": "Ylläpitäjä",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "phone": "Puhelin",
+  "website": "Verkkosivu"
+ },
+ "reports": {
+  "ok": "✅ Auki / kirjoja on",
+  "empty": "📭 Tyhjä tai suljettu",
+  "missing": "❓ Ei enää paikalla"
+ },
+ "landing": {
+  "headline": "Mistä löydän kirjan?",
+  "lead": "Romanian kirjastot ja julkiset kirjakaapit OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "📦",
+    "Ota yksi, jätä yksi",
+    "Löydä kirjanvaihtokaapit kartalta."
+   ],
+   [
+    "📭",
+    "Tyhjä?",
+    "Kerro muille, jos hylly on tyhjä tai paikka suljettu."
+   ]
+  ],
+  "faq": [
+   [
+    "Pitävätkö ajat paikkansa?",
+    "Ne voivat olla vanhentuneita. Varmista kirjastosta ennen lähtöä."
+   ],
+   [
+    "Voinko lisätä kirjakaapin?",
+    "Kyllä, sovelluksessa. Vahvistusten jälkeen se näkyy kaikille."
+   ]
+  ]
+ },
+ "values": {
+  "library": "kirjasto",
+  "public_bookcase": "julkinen kirjakaappi",
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu"
+ },
+ "filters": {
+  "lib": "🏛️ Kirjastot",
+  "box": "📦 Kirjakaapit",
+  "wc": "♿ Esteetön"
+ }
+}

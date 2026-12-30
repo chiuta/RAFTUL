@@ -1,0 +1,55 @@
+{
+ "tagline": "libreriji u xkafef pubbliċi tal-kotba",
+ "singular": "Xkaffa tal-kotba",
+ "fields": {
+  "amenity": "Tip",
+  "opening_hours": "Ħinijiet",
+  "operator": "Operatur",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "phone": "Telefon",
+  "website": "Sit web"
+ },
+ "reports": {
+  "ok": "✅ Miftuħ / fih kotba",
+  "empty": "📭 Vojt jew magħluq",
+  "missing": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn nista’ nsib ktieb?",
+  "lead": "Libreriji u xkafef pubbliċi fir-Rumanija mmappjati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "📦",
+    "Ħu wieħed, ħalli wieħed",
+    "Sib il-kaxxi tal-iskambju tal-kotba fuq il-mappa."
+   ],
+   [
+    "📭",
+    "Vojt?",
+    "Għid lill-oħrajn jekk l-ixkaffa vojta jew il-post magħluq."
+   ]
+  ],
+  "faq": [
+   [
+    "Il-ħinijiet tajbin?",
+    "Jistgħu jkunu skaduti. Iċċekkja mal-librerija qabel tmur."
+   ],
+   [
+    "Nista’ nżid xkaffa?",
+    "Iva, fl-app. Tidher għal kulħadd wara l-konfermi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "librerija",
+  "public_bookcase": "xkaffa pubblika tal-kotba",
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat"
+ },
+ "filters": {
+  "lib": "🏛️ Libreriji",
+  "box": "📦 Xkafef",
+  "wc": "♿ Aċċessibbli"
+ }
+}

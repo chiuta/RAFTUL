@@ -1,0 +1,55 @@
+{
+ "tagline": "leabharlanna agus cófraí leabhar poiblí",
+ "singular": "Seilf leabhar",
+ "fields": {
+  "amenity": "Cineál",
+  "opening_hours": "Uaireanta",
+  "operator": "Oibreoir",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin"
+ },
+ "reports": {
+  "ok": "✅ Ar oscailt / tá leabhair ann",
+  "empty": "📭 Folamh nó dúnta",
+  "missing": "❓ Níl sé ann níos mó"
+ },
+ "landing": {
+  "headline": "Cá bhfaighidh mé leabhar?",
+  "lead": "Leabharlanna agus cófraí leabhar poiblí sa Rómáin mapáilte in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "📦",
+    "Tóg ceann, fág ceann",
+    "Aimsigh na boscaí malartaithe leabhar ar an léarscáil."
+   ],
+   [
+    "📭",
+    "Folamh?",
+    "Inis do dhaoine eile má tá an tseilf folamh nó an áit dúnta."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil na huaireanta ceart?",
+    "D’fhéadfadh siad a bheith as dáta. Seiceáil leis an leabharlann sula dtéann tú."
+   ],
+   [
+    "An féidir liom cófra leabhar a chur leis?",
+    "Is féidir, san aip. Feiceann cách é tar éis deimhnithe."
+   ]
+  ]
+ },
+ "values": {
+  "library": "leabharlann",
+  "public_bookcase": "cófra leabhar poiblí",
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta"
+ },
+ "filters": {
+  "lib": "🏛️ Leabharlanna",
+  "box": "📦 Cófraí leabhar",
+  "wc": "♿ Inrochtana"
+ }
+}

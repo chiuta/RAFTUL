@@ -1,0 +1,55 @@
+{
+ "tagline": "raamatukogud ja avalikud raamatukapid",
+ "singular": "Raamaturiiul",
+ "fields": {
+  "amenity": "Tüüp",
+  "opening_hours": "Lahtiolekuajad",
+  "operator": "Haldaja",
+  "wheelchair": "Ratastooliga ligipääs",
+  "phone": "Telefon",
+  "website": "Veebileht"
+ },
+ "reports": {
+  "ok": "✅ Avatud / raamatud olemas",
+  "empty": "📭 Tühi või suletud",
+  "missing": "❓ Pole enam seal"
+ },
+ "landing": {
+  "headline": "Kust leida raamatut?",
+  "lead": "Rumeenia raamatukogud ja avalikud raamatukapid OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "📦",
+    "Võta üks, jäta üks",
+    "Leia kaardilt raamatuvahetuse kapid."
+   ],
+   [
+    "📭",
+    "Tühi?",
+    "Anna teistele teada, kui riiul on tühi või koht suletud."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas ajad on õiged?",
+    "Need võivad olla aegunud. Kontrolli enne minekut raamatukogust."
+   ],
+   [
+    "Kas saan raamatukapi lisada?",
+    "Jah, rakenduses. Pärast kinnitusi näevad seda kõik."
+   ]
+  ]
+ },
+ "values": {
+  "library": "raamatukogu",
+  "public_bookcase": "avalik raamatukapp",
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud"
+ },
+ "filters": {
+  "lib": "🏛️ Raamatukogud",
+  "box": "📦 Raamatukapid",
+  "wc": "♿ Ligipääsetav"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "knjižnice in javne knjižne omare",
+ "singular": "Knjižna polica",
+ "fields": {
+  "amenity": "Vrsta",
+  "opening_hours": "Delovni čas",
+  "operator": "Upravljavec",
+  "wheelchair": "Dostop z vozičkom",
+  "phone": "Telefon",
+  "website": "Spletna stran"
+ },
+ "reports": {
+  "ok": "✅ Odprto / so knjige",
+  "empty": "📭 Prazno ali zaprto",
+  "missing": "❓ Ni več tam"
+ },
+ "landing": {
+  "headline": "Kje najdem knjigo?",
+  "lead": "Knjižnice in javne knjižne omare v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "📦",
+    "Vzemi eno, pusti eno",
+    "Na zemljevidu poiščite omarice za izmenjavo knjig."
+   ],
+   [
+    "📭",
+    "Prazno?",
+    "Povejte drugim, če je polica prazna ali kraj zaprt."
+   ]
+  ],
+  "faq": [
+   [
+    "Je urnik pravilen?",
+    "Lahko je zastarel. Pred obiskom preverite v knjižnici."
+   ],
+   [
+    "Lahko dodam knjižno omaro?",
+    "Da, v aplikaciji. Po potrditvah jo vidijo vsi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "knjižnica",
+  "public_bookcase": "javna knjižna omara",
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno"
+ },
+ "filters": {
+  "lib": "🏛️ Knjižnice",
+  "box": "📦 Knjižne omare",
+  "wc": "♿ Dostopno"
+ }
+}

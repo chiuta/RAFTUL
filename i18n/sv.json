@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotek och offentliga bokskåp",
+ "singular": "Bokhylla",
+ "fields": {
+  "amenity": "Typ",
+  "opening_hours": "Öppettider",
+  "operator": "Operatör",
+  "wheelchair": "Rullstolsanpassat",
+  "phone": "Telefon",
+  "website": "Webbplats"
+ },
+ "reports": {
+  "ok": "✅ Öppet / har böcker",
+  "empty": "📭 Tomt eller stängt",
+  "missing": "❓ Finns inte längre"
+ },
+ "landing": {
+  "headline": "Var hittar jag en bok?",
+  "lead": "Bibliotek och offentliga bokskåp i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "📦",
+    "Ta en, lämna en",
+    "Hitta bytesskåpen på kartan."
+   ],
+   [
+    "📭",
+    "Tomt?",
+    "Berätta för andra om hyllan är tom eller platsen stängd."
+   ]
+  ],
+  "faq": [
+   [
+    "Stämmer öppettiderna?",
+    "De kan vara inaktuella. Kontrollera med biblioteket innan du går."
+   ],
+   [
+    "Kan jag lägga till ett bokskåp?",
+    "Ja, i appen. Det visas för alla efter bekräftelser."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotek",
+  "public_bookcase": "offentligt bokskåp",
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotek",
+  "box": "📦 Bokskåp",
+  "wc": "♿ Tillgänglig"
+ }
+}

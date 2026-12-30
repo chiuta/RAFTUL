@@ -1,0 +1,55 @@
+{
+ "tagline": "bibliotheken en openbare boekenkastjes",
+ "singular": "Boekenkast",
+ "fields": {
+  "amenity": "Type",
+  "opening_hours": "Openingstijden",
+  "operator": "Exploitant",
+  "wheelchair": "Rolstoeltoegang",
+  "phone": "Telefoon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Open / heeft boeken",
+  "empty": "📭 Leeg of gesloten",
+  "missing": "❓ Er niet meer"
+ },
+ "landing": {
+  "headline": "Waar vind ik een boek?",
+  "lead": "Bibliotheken en openbare boekenkastjes in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "📦",
+    "Neem er een, laat er een",
+    "Vind de ruilkastjes op de kaart."
+   ],
+   [
+    "📭",
+    "Leeg?",
+    "Laat anderen weten als de plank leeg of de plek dicht is."
+   ]
+  ],
+  "faq": [
+   [
+    "Kloppen de openingstijden?",
+    "Ze kunnen verouderd zijn. Vraag het na bij de bibliotheek voor je gaat."
+   ],
+   [
+    "Kan ik een boekenkastje toevoegen?",
+    "Ja, in de app. Na bevestigingen ziet iedereen het."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotheek",
+  "public_bookcase": "openbaar boekenkastje",
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt"
+ },
+ "filters": {
+  "lib": "🏛️ Bibliotheken",
+  "box": "📦 Boekenkastjes",
+  "wc": "♿ Toegankelijk"
+ }
+}
