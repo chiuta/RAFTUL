@@ -1,0 +1,55 @@
+{
+ "tagline": "thư viện và tủ sách công cộng",
+ "singular": "Tủ sách",
+ "fields": {
+  "amenity": "Loại",
+  "opening_hours": "Giờ mở cửa",
+  "operator": "Đơn vị vận hành",
+  "wheelchair": "Lối cho xe lăn",
+  "phone": "Điện thoại",
+  "website": "Trang web"
+ },
+ "reports": {
+  "ok": "✅ Mở / có sách",
+  "empty": "📭 Trống hoặc đóng",
+  "missing": "❓ Không còn ở đó"
+ },
+ "landing": {
+  "headline": "Tìm sách ở đâu?",
+  "lead": "Thư viện và tủ sách công cộng ở Romania theo bản đồ OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "📦",
+    "Lấy một, để lại một",
+    "Tìm các hộp trao đổi sách trên bản đồ."
+   ],
+   [
+    "📭",
+    "Trống?",
+    "Báo cho người khác nếu kệ trống hoặc nơi đó đã đóng."
+   ]
+  ],
+  "faq": [
+   [
+    "Giờ mở cửa có đúng không?",
+    "Có thể đã lỗi thời. Hỏi thư viện trước khi đi."
+   ],
+   [
+    "Tôi thêm tủ sách được không?",
+    "Được, trong ứng dụng. Mọi người thấy sau khi được xác nhận."
+   ]
+  ]
+ },
+ "values": {
+  "library": "thư viện",
+  "public_bookcase": "tủ sách công cộng",
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế"
+ },
+ "filters": {
+  "lib": "🏛️ Thư viện",
+  "box": "📦 Tủ sách",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
