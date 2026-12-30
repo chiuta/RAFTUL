@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteker og offentlige bokskap",
+ "singular": "Bokhylle",
+ "fields": {
+  "amenity": "Type",
+  "opening_hours": "Åpningstider",
+  "operator": "Operatør",
+  "wheelchair": "Rullestoltilgang",
+  "phone": "Telefon",
+  "website": "Nettsted"
+ },
+ "reports": {
+  "ok": "✅ Åpent / har bøker",
+  "empty": "📭 Tomt eller stengt",
+  "missing": "❓ Ikke der lenger"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg finne en bok?",
+  "lead": "Biblioteker og offentlige bokskap i Romania slik de er kartlagt i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "📦",
+    "Ta én, sett inn én",
+    "Finn bokbytteskapene på kartet."
+   ],
+   [
+    "📭",
+    "Tomt?",
+    "Si fra til andre hvis hyllen er tom eller stedet stengt."
+   ]
+  ],
+  "faq": [
+   [
+    "Stemmer åpningstidene?",
+    "De kan være utdaterte. Sjekk med biblioteket før du drar."
+   ],
+   [
+    "Kan jeg legge til et bokskap?",
+    "Ja, i appen. Det vises for alle etter bekreftelser."
+   ]
+  ]
+ },
+ "values": {
+  "library": "bibliotek",
+  "public_bookcase": "offentlig bokskap",
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteker",
+  "box": "📦 Bokskap",
+  "wc": "♿ Tilgjengelig"
+ }
+}

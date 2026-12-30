@@ -1,0 +1,55 @@
+{
+ "tagline": "mga aklatan at pampublikong istante ng libro",
+ "singular": "Istante ng libro",
+ "fields": {
+  "amenity": "Uri",
+  "opening_hours": "Oras",
+  "operator": "Operator",
+  "wheelchair": "Access sa wheelchair",
+  "phone": "Telepono",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Bukas / may mga libro",
+  "empty": "📭 Walang laman o sarado",
+  "missing": "❓ Wala na roon"
+ },
+ "landing": {
+  "headline": "Saan ako makakahanap ng libro?",
+  "lead": "Mga aklatan at pampublikong istante ng libro sa Romania na nai-mapa sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "📦",
+    "Kumuha ng isa, mag-iwan ng isa",
+    "Hanapin sa mapa ang mga kahon ng palitan ng libro."
+   ],
+   [
+    "📭",
+    "Walang laman?",
+    "Sabihin sa iba kung walang laman ang istante o sarado ang lugar."
+   ]
+  ],
+  "faq": [
+   [
+    "Tama ba ang mga oras?",
+    "Maaaring luma na ang mga ito. Alamin sa aklatan bago pumunta."
+   ],
+   [
+    "Puwede ba akong magdagdag ng istante ng libro?",
+    "Oo, sa app. Makikita ito ng lahat pagkatapos ng mga kumpirmasyon."
+   ]
+  ]
+ },
+ "values": {
+  "library": "aklatan",
+  "public_bookcase": "pampublikong istante ng libro",
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado"
+ },
+ "filters": {
+  "lib": "🏛️ Mga aklatan",
+  "box": "📦 Mga istante ng libro",
+  "wc": "♿ Accessible"
+ }
+}

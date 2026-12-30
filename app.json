@@ -7,7 +7,7 @@
   "color": "#1e2a5a",
   "data": "https://chiuta.ro/vatra-date/raftul/",
   "tag": "vatra-raftul",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "fields": {
     "amenity": "Tip",
     "opening_hours": "Program",
