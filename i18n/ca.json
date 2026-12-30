@@ -1,0 +1,55 @@
+{
+ "tagline": "biblioteques i prestatgeries públiques",
+ "singular": "Prestatgeria",
+ "fields": {
+  "amenity": "Tipus",
+  "opening_hours": "Horari",
+  "operator": "Operador",
+  "wheelchair": "Accés amb cadira de rodes",
+  "phone": "Telèfon",
+  "website": "Lloc web"
+ },
+ "reports": {
+  "ok": "✅ Obert / hi ha llibres",
+  "empty": "📭 Buit o tancat",
+  "missing": "❓ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On trobo llibres?",
+  "lead": "Biblioteques i prestatgeries públiques de Romania tal com estan cartografiades a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "📦",
+    "Agafeu-ne un, deixeu-ne un",
+    "Trobeu al mapa les caixes d'intercanvi de llibres."
+   ],
+   [
+    "📭",
+    "Buida?",
+    "Aviseu els altres si el prestatge és buit o el lloc és tancat."
+   ]
+  ],
+  "faq": [
+   [
+    "L'horari és correcte?",
+    "Pot estar desactualitzat. Pregunteu a la biblioteca abans d'anar-hi."
+   ],
+   [
+    "Puc afegir una prestatgeria?",
+    "Sí, a l'aplicació. Tothom la veu després de les confirmacions."
+   ]
+  ]
+ },
+ "values": {
+  "library": "biblioteca",
+  "public_bookcase": "prestatgeria pública",
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat"
+ },
+ "filters": {
+  "lib": "🏛️ Biblioteca",
+  "box": "📦 Prestatgeria",
+  "wc": "♿ Accessible"
+ }
+}
