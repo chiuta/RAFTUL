@@ -1,0 +1,55 @@
+{
+ "tagline": "perpustakaan dan rak buku publik",
+ "singular": "Rak buku",
+ "fields": {
+  "amenity": "Jenis",
+  "opening_hours": "Jam buka",
+  "operator": "Operator",
+  "wheelchair": "Akses kursi roda",
+  "phone": "Telepon",
+  "website": "Situs web"
+ },
+ "reports": {
+  "ok": "✅ Buka / ada buku",
+  "empty": "📭 Kosong atau tutup",
+  "missing": "❓ Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Di mana bisa menemukan buku?",
+  "lead": "Perpustakaan dan rak buku publik di Rumania sebagaimana dipetakan di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "📦",
+    "Ambil satu, taruh satu",
+    "Temukan kotak tukar buku di peta."
+   ],
+   [
+    "📭",
+    "Kosong?",
+    "Beri tahu yang lain jika rak kosong atau tempatnya tutup."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah jam bukanya benar?",
+    "Bisa jadi usang. Tanyakan ke perpustakaan sebelum pergi."
+   ],
+   [
+    "Bisakah menambahkan rak buku?",
+    "Bisa, di aplikasi. Terlihat semua orang setelah dikonfirmasi."
+   ]
+  ]
+ },
+ "values": {
+  "library": "perpustakaan",
+  "public_bookcase": "rak buku publik",
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas"
+ },
+ "filters": {
+  "lib": "🏛️ Perpustakaan",
+  "box": "📦 Rak buku",
+  "wc": "♿ Dapat diakses"
+ }
+}
