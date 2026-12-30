@@ -1,0 +1,55 @@
+{
+ "tagline": "maktaba na kabati za vitabu za umma",
+ "singular": "Kabati la vitabu",
+ "fields": {
+  "amenity": "Aina",
+  "opening_hours": "Saa za kazi",
+  "operator": "Mwendeshaji",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "phone": "Simu",
+  "website": "Tovuti"
+ },
+ "reports": {
+  "ok": "✅ Wazi / lina vitabu",
+  "empty": "📭 Tupu au limefungwa",
+  "missing": "❓ Halipo tena"
+ },
+ "landing": {
+  "headline": "Nitapata kitabu wapi?",
+  "lead": "Maktaba na kabati za vitabu za umma nchini Romania kama zilivyochorwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "📦",
+    "Chukua kimoja, acha kimoja",
+    "Tafuta masanduku ya kubadilishana vitabu kwenye ramani."
+   ],
+   [
+    "📭",
+    "Tupu?",
+    "Waambie wengine ikiwa rafu ni tupu au mahali pamefungwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, saa ni sahihi?",
+    "Huenda zimepitwa na wakati. Hakiki na maktaba kabla ya kwenda."
+   ],
+   [
+    "Naweza kuongeza kabati la vitabu?",
+    "Ndiyo, katika programu. Linaonekana kwa wote baada ya uthibitisho."
+   ]
+  ]
+ },
+ "values": {
+  "library": "maktaba",
+  "public_bookcase": "kabati la vitabu la umma",
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi"
+ },
+ "filters": {
+  "lib": "🏛️ Maktaba",
+  "box": "📦 Kabati za vitabu",
+  "wc": "♿ Inafikika"
+ }
+}
